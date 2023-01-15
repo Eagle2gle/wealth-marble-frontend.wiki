@@ -1,5 +1,6 @@
 ## Coding Convention
 
+## 코드
 [레퍼런스](https://ui.toast.com/fe-guide/ko_CODING-CONVENTION)
 
 |항목|설명|
@@ -46,7 +47,7 @@
 - 소문자 > 대문자
 
 
-### 경로
+## 경로
 - 기본적으로 절대 경로를 사용
 
 <br/>
